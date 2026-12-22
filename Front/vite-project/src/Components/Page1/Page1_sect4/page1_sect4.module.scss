@@ -1,0 +1,34 @@
+.banner {
+  width: 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 82vh;
+  min-height: 490px;
+}
+
+.trigger {
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transition: transform 0.25s ease;
+
+  &:hover {
+    transform: scale(1.08);
+  }
+
+  img {
+    display: block;
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+  }
+}

@@ -1,0 +1,113 @@
+.digest {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  padding: 76px 0;
+  background-color: #0d1518;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 72px;
+    height: 140px;
+    background: repeating-linear-gradient(
+      90deg,
+      rgba(227, 192, 141, 0.3) 0,
+      rgba(227, 192, 141, 0.3) 1px,
+      transparent 1px,
+      transparent 7px
+    );
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    right: -40px;
+    bottom: -20px;
+    width: 160px;
+    height: 160px;
+    background: repeating-linear-gradient(
+      -45deg,
+      rgba(227, 192, 141, 0.3) 0,
+      rgba(227, 192, 141, 0.3) 1px,
+      transparent 1px,
+      transparent 9px
+    );
+    clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+  }
+}
+
+.span {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  width: 78vw;
+  margin: 0 auto;
+}
+
+.lead {
+  flex-shrink: 0;
+
+  p {
+    margin: 0 0 8px;
+    font-family: 'Dancing Script', cursive;
+    font-size: 32px;
+    font-weight: 700;
+    color: #e3c08d;
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 40px;
+    font-weight: 700;
+    color: #ffffff;
+  }
+}
+
+.signup {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 20px;
+  max-width: 780px;
+
+  input {
+    flex: 1;
+    min-width: 0;
+    height: 60px;
+    padding: 0 22px;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    outline: none;
+    background-color: transparent;
+    font-family: inherit;
+    font-size: 16px;
+    color: #ffffff;
+
+    &::placeholder {
+      color: #9ba3a8;
+    }
+  }
+
+  button {
+    flex-shrink: 0;
+    width: 180px;
+    height: 60px;
+    border: none;
+    background-color: #e3c08d;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+
+    &:hover {
+      background-color: #cca772;
+    }
+  }
+}

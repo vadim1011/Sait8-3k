@@ -1,0 +1,106 @@
+.story {
+  overflow: hidden;
+  width: 100%;
+  padding: 90px 0 110px;
+  background-color: #0d1518;
+}
+
+.frame {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 78vw;
+  margin: 0 auto;
+}
+
+.gallery {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  width: 62%;
+
+  img {
+    display: block;
+    width: calc(50% - 12px);
+    height: 580px;
+    object-fit: cover;
+  }
+}
+
+.first {
+  margin-top: 52px;
+  clip-path: polygon(0 0, calc(100% - 56px) 0, 100% 56px, 100% 100%, 0 100%);
+}
+
+.second {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 56px 100%, 0 calc(100% - 56px));
+}
+
+.holder {
+  position: relative;
+  z-index: 2;
+  width: 52%;
+  margin-top: 120px;
+  margin-left: -14%;
+
+  &::after {
+    content: '';
+    position: absolute;
+    right: -28px;
+    bottom: -28px;
+    z-index: -1;
+    width: 150px;
+    height: 150px;
+    background: repeating-linear-gradient(
+      -45deg,
+      rgba(227, 192, 141, 0.35) 0,
+      rgba(227, 192, 141, 0.35) 1px,
+      transparent 1px,
+      transparent 9px
+    );
+    clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+  }
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 50px 54px;
+  background-color: #ffffff;
+  clip-path: polygon(0 0, calc(100% - 52px) 0, 100% 52px, 100% 100%, 0 100%);
+
+  span {
+    margin-bottom: 10px;
+    font-family: 'Dancing Script', cursive;
+    font-size: 32px;
+    font-weight: 700;
+    color: #e3c08d;
+  }
+
+  h2 {
+    margin: 0 0 22px;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #0f1622;
+  }
+
+  p {
+    margin: 0 0 36px;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #808080;
+  }
+
+  a {
+    font-size: 16px;
+    font-weight: 600;
+    color: #d7b686;
+    text-decoration: none;
+
+    &:hover {
+      color: #a26100;
+    }
+  }
+}

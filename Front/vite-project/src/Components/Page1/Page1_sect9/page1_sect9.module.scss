@@ -1,0 +1,163 @@
+.journal {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  padding: 96px 0 112px;
+  background-color: #0b0e11;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 72px;
+    height: 150px;
+    background: repeating-linear-gradient(
+      90deg,
+      rgba(227, 192, 141, 0.35) 0,
+      rgba(227, 192, 141, 0.35) 1px,
+      transparent 1px,
+      transparent 7px
+    );
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 72px;
+    width: 68px;
+    height: 82px;
+    background: repeating-linear-gradient(
+      0deg,
+      rgba(227, 192, 141, 0.35) 0,
+      rgba(227, 192, 141, 0.35) 1px,
+      transparent 1px,
+      transparent 7px
+    );
+  }
+}
+
+.zone {
+  position: relative;
+  z-index: 1;
+  width: 78vw;
+  margin: 0 auto;
+}
+
+.title {
+  margin-bottom: 56px;
+  text-align: center;
+
+  p {
+    margin: 0 0 8px;
+    font-family: 'Dancing Script', cursive;
+    font-size: 34px;
+    font-weight: 700;
+    color: #e3c08d;
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 44px;
+    font-weight: 700;
+    color: #ffffff;
+  }
+}
+
+.pending {
+  font-size: 16px;
+  color: #e3c08d;
+  text-align: center;
+}
+
+.fault {
+  font-size: 16px;
+  color: #ff6b6b;
+  text-align: center;
+}
+
+.shelf {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.block {
+  display: flex;
+  flex-direction: column;
+  background-color: #182226;
+  clip-path: polygon(0 0, calc(100% - 56px) 0, 100% 56px, 100% 100%, 0 100%);
+  transition: transform 0.25s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+
+    .meta h3 {
+      color: #e3c08d;
+    }
+  }
+
+  &:nth-child(2) .meta h3 {
+    color: #e3c08d;
+  }
+}
+
+.thumb {
+  overflow: hidden;
+  width: 100%;
+  height: 270px;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 30px 26px 32px;
+
+  h3 {
+    overflow: hidden;
+    margin: 0 0 16px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #ffffff;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    transition: color 0.2s ease;
+  }
+
+  p {
+    flex: 1;
+    margin: 0 0 28px;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #808080;
+  }
+}
+
+.writer {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  span:last-child {
+    font-size: 16px;
+    font-weight: 500;
+    color: #d4d8db;
+  }
+}
+
+.dot {
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: #d0d0d0;
+}
